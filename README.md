@@ -3,11 +3,13 @@ Step by step setup for Fedora 43 KDE
 
 This is for people using NVidia graphics cards. (Should work for anyone using RTX 20X0 cards or never, but for now even GTX 10X0 cards).
 
-It's mostly my own notes on how to setup Fedora.
+It's mostly my own notes on how to setup Fedora but can be used by anyone.
 
 
 ## Install Fedora 43 KDE from iso.
 
+
+```
 Recommended:
 Increase /boot partition to 10 GB so you can keep more kernels. Not required.
 I prefer using ext4 as my file system as it is one of the most proven, compatible and fastest file systems (up to 10x faster than btrfs etc).
@@ -89,3 +91,4 @@ After main add:
 installonly_limit=20
 
 Save with Ctrl+X then y.
+```

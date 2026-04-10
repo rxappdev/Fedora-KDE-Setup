@@ -74,6 +74,9 @@ nvidia-smi
 sudo dnf config-manager addrepo --from-repofile=https://brave-browser-rpm-release.s3.brave.com/brave-browser.repo
 sudo dnf install brave-browser
 
+Enable HDR by right clicking Brave in start menu, Edit Application... and change Command-line arguments from %U to:
+%U --disable-features=WaylandWpColorManagerV1
+
 If you have any crashes/lag/stuttering/random problems follow my guide on how to downgrade on a more stable kernel:
 https://www.reddit.com/r/Fedora/comments/1qapprf/downgrade_fedora_43_kde_kernel_if_you_are_facing/
 
